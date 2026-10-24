@@ -14,8 +14,7 @@
 🎯 “Kafama koyduysam olur.” tarzında takılıyorum, kendi fikirlerimle üretmeyi seviyorum.  
 💻 Geceleri kod yazar, sabahları kahveyle debug yaparım ☕
 
-📍 Projemize katılmak istersen:
-[👉 discord.gg/auranest](https://discord.gg/auranest)
+
 
 
 
