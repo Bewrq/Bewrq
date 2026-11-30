@@ -39,7 +39,7 @@ Benimle birlikte bu yolda yürüyen efsaneler 💫
 
 
 
- Volta miladves • marcel • realnagatso • bbevq.zipp • onurx.
+• miladves • Volta • marcel • realnagatso • bbevq.zipp • onurx.
 
 ---
 
