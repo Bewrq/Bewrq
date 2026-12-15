@@ -100,4 +100,4 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .pic{animation-name:pc}@keyframes pc{0%,96%,100%{opacity:.14}6%,87%{opacity:1}}
 .beam{animation-name:shine;opacity:0}@keyframes shine{0%,10%,22%,100%{opacity:0}16%{opacity:.72}}
 .lit{animation-name:lightup}@keyframes lightup{0%,2%,90%,100%{opacity:0}6%,85%{opacity:1}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="0" y="0" width="320" height="106" rx="0" fill="#000000" /><g transform="translate(53 37) scale(1.3333333333333333)"><path d="M4 20V5Q4 3 6 3H20V17H7Q1 19 7 22H20V17 M9 7H15" fill="none" stroke="#FF5A5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><text x="99" y="61" font-size="23" fill="#F5F5F5" text-anchor="start">Repositories</text></svg>
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g transform="translate(53 37) scale(1.3333333333333333)"><path d="M4 20V5Q4 3 6 3H20V17H7Q1 19 7 22H20V17 M9 7H15" fill="none" stroke="#C21B2C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><text x="99" y="61" font-size="23" fill="#1F2328" text-anchor="start">Repositories</text></svg>
